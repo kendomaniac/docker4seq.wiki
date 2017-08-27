@@ -1,4 +1,4 @@
-## Info on the functionalities of the package are available at: 
+## Info on the functionalities of the packages are available at: 
 
 * [docker4seq/4SeqGUI vignette](http://rpubs.com/rcaloger/293366)
 
